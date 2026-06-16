@@ -16,7 +16,6 @@ report/*.log
 report/*.synctex.gz
 report/*.toc
 report/*.out
-report/*.pdf
 report/.DS_Store
 
 # macOS
