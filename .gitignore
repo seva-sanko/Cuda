@@ -1,0 +1,27 @@
+# SSH keys
+sanko.vv
+sanko.vv.pub
+
+# Compiled binaries
+vis
+*.o
+*.out
+
+# Duplicate files
+*\ —\ копия.*
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.synctex.gz
+report/*.toc
+report/*.out
+report/*.pdf
+report/.DS_Store
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Claude
+.claude/
